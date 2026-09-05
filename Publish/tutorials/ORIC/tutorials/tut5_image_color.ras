@@ -9,7 +9,7 @@ var
 	
 	// the last parameter is the threshold for number of non-blac pixel
 	// higher number means more correct colors, but worse pixels. values 0-8
-	@export "resources/images/image_logo.flf" "resources/images/image2.bin" 2
+	@export "resources/images/image21.flf" "resources/images/image2.bin" 2
 	
 	img : incbin("resources/images/image2.bin") compressed;
 
