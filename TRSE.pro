@@ -145,6 +145,7 @@ freebsd*{
 
 
 SOURCES += source/main.cpp\
+    source/Compiler/codegen/methods/methodstripe.cpp \
     source/Compiler/optimiser/postoptimiser6502.cpp \
     source/LeLib/limage/limageoric.cpp \
     source/dialogs/formtutorialitem.cpp \
@@ -472,6 +473,7 @@ SOURCES += source/main.cpp\
 
 
 HEADERS  += source/mainwindow.h \
+    source/Compiler/codegen/methods/methodstripe.h \
     source/Compiler/optimiser/postoptimiser6502.h \
     source/LeLib/limage/limageoric.h \
     source/dialogs/formtutorialitem.h \
