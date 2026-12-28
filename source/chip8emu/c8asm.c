@@ -238,7 +238,10 @@ static int parse_int(/*const*/ char ** expression,const int linenum){
         exit_error("error%d: Invalid Immediate\n", linenum);
     if (base!=10)
         (*expression)++;
-    return (int)strtol(*expression, expression, base);
+    char *endptr = NULL;
+    int value = (int)strtol(*expression, &endptr, base);
+    *expression = endptr;
+    return value;
 }
 
 

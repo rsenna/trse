@@ -41342,7 +41342,7 @@ static void ma_get_standard_channel_map_microsoft(ma_uint32 channels, ma_channel
             if (iChannel < MA_MAX_CHANNELS) {
                 pChannelMap[iChannel] = (ma_channel)(MA_CHANNEL_AUX_0 + (iChannel-8));
             } else {
-                pChannelMap[iChannel] = MA_CHANNEL_NONE;
+                break;
             }
         }
     }
